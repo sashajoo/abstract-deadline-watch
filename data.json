@@ -1,0 +1,2114 @@
+[
+ {
+  "id": "aua",
+  "short": "AUA 2027",
+  "name": "AUA Annual Meeting",
+  "area": "Urology",
+  "group": "Major urology",
+  "relevance": "core",
+  "url": "https://www.auanet.org/AUA2027/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-05-21",
+  "meeting_end": "2027-05-24",
+  "city": "San Diego, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-02",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Trials in progress",
+    "date": "2027-01-22",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted",
+    "note": "Ongoing clinical trials only"
+   },
+   {
+    "kind": "Trial results",
+    "date": "2027-02-15",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted",
+    "note": "P2s: primary results of randomized phase II/III trials only; opens 8 Jan"
+   }
+  ],
+  "note": "Regular abstracts closed 2 Nov 2026; decisions by 7 Jan 2027. The two later deadlines are for clinical trials only.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "eau",
+  "short": "EAU 2027",
+  "name": "42nd Annual EAU Congress",
+  "area": "Urology",
+  "group": "Major urology",
+  "relevance": "core",
+  "url": "https://eaucongress.uroweb.org/scientific-programme/abstract-submission",
+  "cycle": "2027",
+  "meeting_start": "2027-03-19",
+  "meeting_end": "2027-03-22",
+  "city": "Amsterdam, Netherlands",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-01",
+    "time": "11:59 PM",
+    "tz": "CET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-01-23",
+    "time": "11:59 PM",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Late-breaking opens 21 Dec 2026, final data only. EAU expected a placeholder by 1 Nov, but authors without one may still submit if the abstract meets the late-breaking rules.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "ascogu",
+  "short": "ASCO GU 2027",
+  "name": "ASCO Genitourinary Cancers Symposium",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "core",
+  "url": "https://asco.confex.com/asco/gucs2027/cfp.cgi",
+  "cycle": "2027",
+  "meeting_start": "2027-02-11",
+  "meeting_end": "2027-02-13",
+  "city": "San Francisco, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-10-13",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Co-sponsored by ASCO, ASTRO and SUO.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "suo",
+  "short": "SUO",
+  "name": "Society of Urologic Oncology Annual Meeting",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "core",
+  "url": "https://suonet.org/events/annual-meeting/abstracts",
+  "cycle": "2026",
+  "meeting_start": "2026-12-01",
+  "meeting_end": "2026-12-04",
+  "city": "San Diego, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-08-05",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2026-10-15",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Abstracts were due 5 Aug in 2025 and 2026. Late-breaking was 15 Oct 2026 (in 2025 the deadline was extended to 15 Oct). No time of day is posted.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "sbur",
+  "short": "SBUR",
+  "name": "Society for Basic Urologic Research Annual Meeting",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "core",
+  "url": "https://sbur.org/upcoming-meetings/",
+  "cycle": "2026",
+  "meeting_start": "2026-11-12",
+  "meeting_end": "2026-11-15",
+  "city": "Memphis, TN",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-08-03",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "The deadline day changes: 18 Aug in 2025, 3 Aug in 2026 (from the UW-Madison CAIRIBU listing). Submissions go through Oxford Abstracts.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-11-11",
+   "meeting_end": "2027-11-14",
+   "city": "Portland, OR"
+  }
+ },
+ {
+  "id": "pcf",
+  "short": "PCF Retreat",
+  "name": "Prostate Cancer Foundation Annual Scientific Retreat",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "core",
+  "url": "https://www.pcf.org/our-impact/scientific-retreat/poster-abstracts/",
+  "cycle": "2026",
+  "meeting_start": "2026-10-02",
+  "meeting_end": "2026-10-04",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-09-02",
+    "tz": "PT",
+    "status": "posted"
+   }
+  ],
+  "note": "Attendance is by invitation. Poster abstracts (450 words) are sent by attendees through the retreat registration site. The 2027 retreat is about 12 days later than 2026, so the deadline may move later too.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-10-14",
+   "meeting_end": "2027-10-16",
+   "city": "Phoenix, AZ"
+  }
+ },
+ {
+  "id": "psma-beyond",
+  "short": "PSMA & Beyond 2027",
+  "name": "PSMA & Beyond Conference (UCSF and UCLA)",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "core",
+  "url": "https://psmaconference.ucsf.edu/node/151",
+  "cycle": "2027",
+  "meeting_start": "2027-03-18",
+  "meeting_end": "2027-03-19",
+  "city": "San Francisco, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-12-14",
+    "time": "5:00 PM",
+    "tz": "PT",
+    "status": "posted"
+   }
+  ],
+  "note": "PSMA PET and radioligand therapy. Send a PDF by email; abstract body up to 450 words. Decisions by 15 Jan 2027.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "emuc",
+  "short": "EMUC",
+  "name": "European Multidisciplinary Congress on Urological Cancers",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "related",
+  "url": "https://emuc.org/scientific-programme/abstracts/",
+  "cycle": "2026",
+  "meeting_start": "2026-11-05",
+  "meeting_end": "2026-11-08",
+  "city": "Brussels, Belgium",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-08-01",
+    "time": "11:59 PM",
+    "tz": "CEST",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2026-10-01",
+    "time": "11:59 PM",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Abstracts are published in European Urology Open Science. EMUC26 included the ESOU (UROONCO) meeting.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "apcc",
+  "short": "APCC",
+  "name": "Asia-Pacific Prostate Cancer Conference",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "related",
+  "url": "https://www.prostatecancerconference.org.au/",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-04-20",
+    "tz": "AEST",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-08-12",
+   "meeting_end": "2027-08-14",
+   "city": "Brisbane, Australia"
+  }
+ },
+ {
+  "id": "gps-admetech",
+  "short": "Global Prostate Summit",
+  "name": "Global Summit on Precision Diagnosis and Treatment of Prostate Cancer (AdMeTech)",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "other",
+  "url": "https://www.admetech.org/annual-global-summit-on-precision-diagnosis-for-prostate-cancer/",
+  "cycle": "2026",
+  "meeting_start": "2026-10-06",
+  "meeting_end": "2026-10-08",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-07-31",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Encore abstracts allowed.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "esmo-gu-asia",
+  "short": "ESMO GU Asia 2027",
+  "name": "ESMO Genitourinary Cancers Asia",
+  "area": "Urology",
+  "group": "Uro-oncology",
+  "relevance": "related",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-genitourinary-cancers-asia-2027/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-01-15",
+  "meeting_end": "2027-01-17",
+  "city": "Hong Kong",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-10-13",
+    "time": "12:00 PM",
+    "tz": "CEST",
+    "status": "posted"
+   }
+  ],
+  "note": "Has a prostate cancer category.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "ikcs-eu",
+  "short": "IKCS Europe",
+  "name": "International Kidney Cancer Symposium: Europe",
+  "area": "Urology",
+  "group": "Kidney & bladder",
+  "relevance": "related",
+  "url": "https://www.kidneycancer.org/event/2027-ikcs-europe/",
+  "cycle": "2026",
+  "city": "Paris, France",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-02-06",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "A placeholder is due on the same day.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-04-15",
+   "meeting_end": "2027-04-17",
+   "city": "Sitges, Spain"
+  }
+ },
+ {
+  "id": "ikcs-na",
+  "short": "IKCS North America",
+  "name": "International Kidney Cancer Symposium: North America",
+  "area": "Urology",
+  "group": "Kidney & bladder",
+  "relevance": "related",
+  "url": "https://www.kidneycancer.org/event/2027-ikcs-north-america/",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-08-28",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "A placeholder is due on the same day.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-11-18",
+   "meeting_end": "2027-11-20",
+   "city": "Phoenix, AZ"
+  }
+ },
+ {
+  "id": "kcrs",
+  "short": "KCRS",
+  "name": "Kidney Cancer Research Summit (KidneyCAN)",
+  "area": "Urology",
+  "group": "Kidney & bladder",
+  "relevance": "related",
+  "url": "https://kcrs.kidneycan.org/",
+  "cycle": "2025",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2025-05-19",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Has basic and translational categories. Last date found is from 2025.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-07-15",
+   "meeting_end": "2027-07-16"
+  }
+ },
+ {
+  "id": "ibcn",
+  "short": "IBCN",
+  "name": "International Bladder Cancer Network Annual Meeting",
+  "area": "Urology",
+  "group": "Kidney & bladder",
+  "relevance": "other",
+  "url": "https://www.ibcnweb.com/2027-ibcn-meeting/",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-06-15",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Members only. The 2026 portal ran from about 18 May to mid-June, so this date is rough.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-09-09",
+   "meeting_end": "2027-09-11",
+   "city": "Malmö, Sweden"
+  }
+ },
+ {
+  "id": "wsaua",
+  "short": "WSAUA 2027",
+  "name": "Western Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "core",
+  "url": "https://www.wsaua.org/meetings",
+  "cycle": "2027",
+  "meeting_start": "2027-10-24",
+  "meeting_end": "2027-10-28",
+  "city": "Honolulu, HI",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-06-11",
+    "tz": "PT",
+    "status": "posted"
+   }
+  ],
+  "note": "UCSF is in the Western Section. WSAUA lists 11 June every year; submission is not open yet.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "cua",
+  "short": "CUA 2027",
+  "name": "Canadian Urological Association Annual Meeting",
+  "area": "Urology",
+  "group": "General urology",
+  "relevance": "related",
+  "url": "https://www.cuameeting.org/abstract-submission/",
+  "cycle": "2027",
+  "meeting_start": "2027-06-25",
+  "meeting_end": "2027-06-27",
+  "city": "Halifax, Canada",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-11",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-03-08",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Submission opened 2 Nov 2026.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "siu",
+  "short": "SIU",
+  "name": "Société Internationale d'Urologie Congress",
+  "area": "Urology",
+  "group": "General urology",
+  "relevance": "related",
+  "url": "https://www.siu-urology.org/congress-2026/abstracts",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-03-25",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2026-09-30",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "2027 city and dates not posted.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "ncsaua",
+  "short": "NCS-AUA 2027",
+  "name": "North Central Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "other",
+  "url": "https://abstracts.ncsaua.org",
+  "cycle": "2027",
+  "meeting_start": "2027-10-27",
+  "meeting_end": "2027-10-30",
+  "city": "Kohler, WI",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-02-19",
+    "time": "11:59 PM",
+    "tz": "CT",
+    "status": "posted"
+   }
+  ],
+  "note": "Opens 10 Dec 2026. Abstracts sent to other meetings are accepted.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "scsaua",
+  "short": "SCS-AUA 2027",
+  "name": "South Central Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "other",
+  "url": "https://abstracts.scsaua.org",
+  "cycle": "2027",
+  "meeting_start": "2027-09-15",
+  "meeting_end": "2027-09-18",
+  "city": "Fort Worth, TX",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-03-05",
+    "time": "11:59 PM",
+    "tz": "CT",
+    "status": "posted"
+   }
+  ],
+  "note": "Opens 18 Dec 2026.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "maaua",
+  "short": "MA-AUA",
+  "name": "Mid-Atlantic Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "other",
+  "url": "https://maaua.org/annual-meeting/",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-03-14",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "14 Mar in both 2025 and 2026.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-09-09",
+   "meeting_end": "2027-09-11",
+   "city": "Roanoke, VA"
+  }
+ },
+ {
+  "id": "neaua",
+  "short": "NEAUA",
+  "name": "New England Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "other",
+  "url": "https://meeting.neaua.org/Abstract-Submission",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-04-06",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Has a basic science category. In 2026 the deadline was extended to 20 Apr.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-09-09",
+   "meeting_end": "2027-09-11",
+   "city": "Bretton Woods, NH"
+  }
+ },
+ {
+  "id": "nsaua",
+  "short": "NS-AUA",
+  "name": "Northeastern Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "other",
+  "url": "https://abstracts.nsaua.org",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-05-01",
+    "time": "11:59 PM",
+    "tz": "CT",
+    "status": "posted"
+   }
+  ],
+  "note": "In 2026 the deadline was extended to 25 May.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-09-23",
+   "meeting_end": "2027-09-25",
+   "city": "Toronto, Canada"
+  }
+ },
+ {
+  "id": "sesaua",
+  "short": "SESAUA 2027",
+  "name": "Southeastern Section AUA Annual Meeting",
+  "area": "Urology",
+  "group": "AUA sections",
+  "relevance": "other",
+  "url": "https://abstracts.sesaua.org",
+  "cycle": "2027",
+  "meeting_start": "2027-03-17",
+  "meeting_end": "2027-03-20",
+  "city": "Las Vegas, NV",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-09-10",
+    "time": "11:59 PM",
+    "tz": "CT",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "erus",
+  "short": "ERUS",
+  "name": "EAU Robotic Urology Section Meeting",
+  "area": "Urology",
+  "group": "Robotics & endourology",
+  "relevance": "other",
+  "url": "https://erus.uroweb.org/the-meeting/erus27/",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-06-12",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Surgical and video abstracts.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-09-08",
+   "meeting_end": "2027-09-10",
+   "city": "Budapest, Hungary"
+  }
+ },
+ {
+  "id": "narus",
+  "short": "NARUS 2027",
+  "name": "North American Robotic Urology Symposium",
+  "area": "Urology",
+  "group": "Robotics & endourology",
+  "relevance": "other",
+  "url": "https://s2.goeshow.com/vam/narus/2027/abstract_submission.cfm",
+  "cycle": "2027",
+  "meeting_start": "2027-01-28",
+  "meeting_end": "2027-01-30",
+  "city": "Las Vegas, NV",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-02",
+    "tz": "PT",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "wcet",
+  "short": "WCET",
+  "name": "World Congress of Endourology and Uro-Technology",
+  "area": "Urology",
+  "group": "Robotics & endourology",
+  "relevance": "other",
+  "url": "https://www.endourology.org/",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-07-01",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "jua",
+  "short": "JUA 2027",
+  "name": "Japanese Urological Association Annual Meeting",
+  "area": "Urology",
+  "group": "International urology",
+  "relevance": "other",
+  "url": "https://site2.convention.co.jp/jua2027/english/",
+  "cycle": "2027",
+  "meeting_start": "2027-04-15",
+  "meeting_end": "2027-04-17",
+  "city": "Kobe, Japan",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-10-07",
+    "tz": "JST",
+    "status": "posted"
+   }
+  ],
+  "note": "Takes English abstracts. Has an international award with a travel grant.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "chinese-ua",
+  "short": "Chinese UA",
+  "name": "Chinese Urological Association Annual Meeting",
+  "area": "Urology",
+  "group": "International urology",
+  "relevance": "other",
+  "url": "https://uroweb.org/education-events/33rd-annual-meeting-of-the-chinese-urological-association-abstract-deadline",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-06-01",
+    "time": "11:59 PM",
+    "tz": "CN",
+    "status": "posted"
+   }
+  ],
+  "note": "Date from the EAU events calendar. English rules not confirmed.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "asco",
+  "short": "ASCO 2027",
+  "name": "ASCO Annual Meeting",
+  "area": "Oncology",
+  "group": "Major oncology",
+  "relevance": "core",
+  "url": "https://asco.confex.com/asco/2027/cfp.cgi",
+  "cycle": "2027",
+  "meeting_start": "2027-06-04",
+  "meeting_end": "2027-06-08",
+  "city": "Chicago, IL",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-26",
+    "time": "11:59 PM",
+    "tz": "UTC",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-03-08",
+    "time": "12:00 PM",
+    "tz": "ET",
+    "status": "posted",
+    "note": "Placeholder required by 26 Jan"
+   }
+  ],
+  "note": "ASCO's two pages disagree: the abstract site says 11:59 PM UTC, the Dates to Know page says 11:59 PM ET. The earlier time (UTC) is shown here.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "aacr",
+  "short": "AACR 2027",
+  "name": "AACR Annual Meeting",
+  "area": "Oncology",
+  "group": "Major oncology",
+  "relevance": "core",
+  "url": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/key-dates/",
+  "cycle": "2027",
+  "meeting_start": "2027-04-02",
+  "meeting_end": "2027-04-07",
+  "city": "Orlando, FL",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-10",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-01-06",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted",
+    "note": "Opens 2 Dec; for data not available by 10 Nov"
+   }
+  ],
+  "note": "Late-breaking and clinical trial abstracts open 2 Dec 2026. Placeholder final data due 28 Jan 2027, noon ET.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "esmo",
+  "short": "ESMO 2027",
+  "name": "ESMO Congress",
+  "area": "Oncology",
+  "group": "Major oncology",
+  "relevance": "core",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-congress-2027/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-09-17",
+  "meeting_end": "2027-09-21",
+  "city": "Barcelona, Spain",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-05-11",
+    "time": "2:00 PM",
+    "tz": "UTC",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-08-03",
+    "time": "2:00 PM",
+    "tz": "UTC",
+    "status": "posted",
+    "note": "Placeholder must be in by 11 May"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "esmo-tat",
+  "short": "ESMO TAT 2027",
+  "name": "ESMO Targeted Anticancer Therapies Congress",
+  "area": "Oncology",
+  "group": "ESMO",
+  "relevance": "related",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-targeted-anticancer-therapies-congress-2027/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-02-22",
+  "meeting_end": "2027-02-24",
+  "city": "Paris, France",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-12-01",
+    "time": "9:00 PM",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Has a category for DNA repair, epigenetics, cell and gene therapies.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "esmo-sarcoma",
+  "short": "ESMO Sarcoma 2027",
+  "name": "ESMO Sarcoma and Rare Cancers Congress",
+  "area": "Oncology",
+  "group": "ESMO",
+  "relevance": "other",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-sarcoma-and-rare-cancers-congress-2027/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-03-04",
+  "meeting_end": "2027-03-06",
+  "city": "Lugano, Switzerland",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-24",
+    "time": "9:00 PM",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "eacr",
+  "short": "EACR 2027",
+  "name": "EACR Congress (European Association for Cancer Research)",
+  "area": "Oncology",
+  "group": "Major oncology",
+  "relevance": "related",
+  "url": "https://2027.eacr.org/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-06-14",
+  "meeting_end": "2027-06-17",
+  "city": "Bilbao, Spain",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-03-02",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Submission opens 1 Dec 2026.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "aacr-io",
+  "short": "AACR IO 2027",
+  "name": "AACR Immuno-Oncology",
+  "area": "Oncology",
+  "group": "Immunotherapy",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/aacr-io-2027/abstracts/",
+  "cycle": "2027",
+  "meeting_start": "2027-02-28",
+  "meeting_end": "2027-03-03",
+  "city": "Los Angeles, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-12-07",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-01-27",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "sitc",
+  "short": "SITC",
+  "name": "Society for Immunotherapy of Cancer Annual Meeting",
+  "area": "Oncology",
+  "group": "Immunotherapy",
+  "relevance": "related",
+  "url": "https://www.sitcancer.org/2027/home",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-06-25",
+    "time": "5:00 PM",
+    "tz": "PT",
+    "status": "posted"
+   }
+  ],
+  "note": "SITC says 2027 regular abstracts close in June; the day is not posted yet.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-11-03",
+   "meeting_end": "2027-11-07",
+   "city": "National Harbor, MD"
+  }
+ },
+ {
+  "id": "molt",
+  "short": "Molecular Targets",
+  "name": "AACR-NCI-EORTC Molecular Targets and Cancer Therapeutics",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/aacr-nci-eortc-international-conference-molecular-targets-and-cancer-therapeutics/",
+  "cycle": "2026",
+  "city": "Barcelona, Spain",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-07-08",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Held every year, hosted in turn by AACR (US) and EORTC (Europe). The last AACR-hosted deadline was 21 Jul 2025, 1 PM ET.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-10-26",
+   "meeting_end": "2027-10-30",
+   "city": "Chicago, IL"
+  }
+ },
+ {
+  "id": "aacr-rlt",
+  "short": "AACR Radioligand Therapy",
+  "name": "AACR Special Conference: Cancer Biology-informed Radioligand Therapy",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-cancer-biology-informed-radioligand-therapy/abstracts/",
+  "cycle": "2027",
+  "meeting_start": "2027-01-07",
+  "meeting_end": "2027-01-10",
+  "city": "San Diego, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-10-21",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-inflam",
+  "short": "AACR Inflammation and Cancer",
+  "name": "AACR Conference: Inflammation and Cancer, From Immune Defense to Immune Escape",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/inflammation-and-cancer/abstracts/",
+  "cycle": "2027",
+  "meeting_start": "2027-06-25",
+  "meeting_end": "2027-06-27",
+  "city": "San Diego, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-04-12",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-dormancy",
+  "short": "AACR Dormancy",
+  "name": "AACR Special Conference: Cancer Dormancy and Residual Disease",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-cancer-dormancy-and-residual-disease/abstracts/",
+  "cycle": "2027",
+  "meeting_start": "2027-07-15",
+  "meeting_end": "2027-07-18",
+  "city": "Toronto, Canada",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-04-20",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "snmmi",
+  "short": "SNMMI 2027",
+  "name": "SNMMI Annual Meeting (Society of Nuclear Medicine and Molecular Imaging)",
+  "area": "Oncology",
+  "group": "Imaging & radiation",
+  "relevance": "related",
+  "url": "https://snmmi.org/AM/Scientific-Program/Post_Abstracts.aspx",
+  "cycle": "2027",
+  "meeting_start": "2027-06-05",
+  "meeting_end": "2027-06-08",
+  "city": "Washington, DC",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-11",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Main meeting for PSMA PET and radioligand therapy. No extensions.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "astro",
+  "short": "ASTRO 2027",
+  "name": "ASTRO Annual Meeting (American Society for Radiation Oncology)",
+  "area": "Oncology",
+  "group": "Imaging & radiation",
+  "relevance": "related",
+  "url": "https://astro.confex.com/astro/2027/cfp.cgi",
+  "cycle": "2027",
+  "meeting_start": "2027-09-18",
+  "meeting_end": "2027-09-22",
+  "city": "Chicago, IL",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-03-01",
+    "time": "11:59 PM",
+    "tz": "PT",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-07-09",
+    "time": "11:59 PM",
+    "tz": "PT",
+    "status": "posted",
+    "note": "Placeholder by 1 Mar"
+   }
+  ],
+  "note": "Opens 2 Dec 2026. $75 fee per abstract.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "eanm",
+  "short": "EANM",
+  "name": "EANM Annual Congress (European Association of Nuclear Medicine)",
+  "area": "Oncology",
+  "group": "Imaging & radiation",
+  "relevance": "related",
+  "url": "https://eanm.org/congress-scientific-events/eanm26",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-04-24",
+    "time": "11:59 PM",
+    "tz": "CEST",
+    "status": "posted"
+   }
+  ],
+  "note": "In 2026 the deadline was extended to 3 May.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "astro-rpt",
+  "short": "ASTRO RPT Symposium",
+  "name": "ASTRO Multidisciplinary Radiopharmaceutical Therapy Symposium",
+  "area": "Oncology",
+  "group": "Imaging & radiation",
+  "relevance": "other",
+  "url": "https://astro.confex.com/astro/rpts2027/cfp.cgi",
+  "cycle": "2027",
+  "meeting_start": "2027-03-18",
+  "meeting_end": "2027-03-19",
+  "city": "Chantilly, VA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-20",
+    "time": "11:59 PM",
+    "tz": "PT",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "keystone-epi",
+  "short": "Keystone Epigenetics 2027",
+  "name": "Keystone Symposia: Epigenetics in Health and Disease",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/d42027",
+  "cycle": "2027",
+  "meeting_start": "2027-04-12",
+  "meeting_end": "2027-04-15",
+  "city": "Banff, Canada",
+  "deadlines": [
+   {
+    "kind": "Short talk",
+    "date": "2026-12-17",
+    "tz": "MT",
+    "status": "posted"
+   },
+   {
+    "kind": "Poster only",
+    "date": "2027-03-23",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "keystone-io",
+  "short": "Keystone Cancer Immunotherapy 2027",
+  "name": "Keystone Symposia: Cancer Immunotherapy, Bridging Basic Research and Clinical Translation",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/a12027",
+  "cycle": "2027",
+  "meeting_start": "2027-01-24",
+  "meeting_end": "2027-01-27",
+  "city": "Breckenridge, CO",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-01-04",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 29 Sep 2026.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "grc-hdc",
+  "short": "GRC Hormone-Dependent Cancers",
+  "name": "Gordon Research Conference: Hormone-Dependent Cancers",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://www.grc.org/hormone-dependent-cancers-conference/2027/",
+  "cycle": "2027",
+  "meeting_start": "2027-06-20",
+  "meeting_end": "2027-06-25",
+  "city": "Noordwijkerhout, Netherlands",
+  "deadlines": [
+   {
+    "kind": "Application",
+    "date": "2027-05-23",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Covers prostate and breast cancer. You apply to attend; the poster abstract goes in with the application. Held every 2 years. A Gordon Research Seminar for students and postdocs runs 19-20 Jun.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "grc-cge",
+  "short": "GRC Cancer Genetics & Epigenetics",
+  "name": "Gordon Research Conference: Cancer Genetics and Epigenetics",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://www.grc.org/cancer-genetics-and-epigenetics-conference/2027",
+  "cycle": "2027",
+  "meeting_start": "2027-05-23",
+  "meeting_end": "2027-05-28",
+  "city": "Barga, Italy",
+  "deadlines": [
+   {
+    "kind": "Application",
+    "date": "2027-04-25",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "You apply to attend; the poster abstract goes in with the application. Held every 2 years. A Gordon Research Seminar for students and postdocs runs 22-23 May.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "keystone-adc",
+  "short": "Keystone Antibodies as Drugs 2027",
+  "name": "Keystone Symposia: Antibodies as Drugs: Evolving Designs, Formats and Approaches",
+  "area": "Basic science",
+  "group": "Antibodies & cell therapy",
+  "relevance": "related",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/K72027",
+  "cycle": "2027",
+  "meeting_start": "2027-02-22",
+  "meeting_end": "2027-02-25",
+  "city": "Banff, Canada",
+  "deadlines": [
+   {
+    "kind": "Short talk",
+    "date": "2026-11-24",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted",
+    "note": "Also the scholarship deadline"
+   },
+   {
+    "kind": "Poster only",
+    "date": "2027-02-02",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "Antibody-drug conjugates, bispecifics and new antibody formats.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "embl-drugres",
+  "short": "EMBO|EMBL Drug Resistance 2027",
+  "name": "EMBO | EMBL Symposium: Mechanisms of drug resistance and tolerance in bacteria, fungi, and cancer",
+  "area": "Basic science",
+  "group": "EMBO & EMBL",
+  "relevance": "other",
+  "url": "https://www.embl.org/about/info/course-and-conference-office/events/ees27-05/",
+  "cycle": "2027",
+  "meeting_start": "2027-03-09",
+  "meeting_end": "2027-03-12",
+  "city": "Heidelberg, Germany",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-11-24",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Only on-site registrants can submit. Cancer is one of three themes.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-datasci",
+  "short": "AACR Data Science & AI 2027",
+  "name": "AACR Data Science and Artificial Intelligence in Oncology Conference",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "other",
+  "url": "https://www.aacr.org/meeting/data-science/abstracts/",
+  "cycle": "2027",
+  "meeting_start": "2027-03-04",
+  "meeting_end": "2027-03-07",
+  "city": "San Francisco, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-12-08",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "keystone-tcells",
+  "short": "Keystone T Cells 2027",
+  "name": "Keystone Symposia: T Cells: From Basic Biology to Therapeutic Applications",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/J22027",
+  "cycle": "2027",
+  "meeting_start": "2027-01-11",
+  "meeting_end": "2027-01-14",
+  "city": "Banff, Canada",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2026-12-21",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 15 Sep 2026. CAR-T and T-cell engager work fits here.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "endo",
+  "short": "ENDO 2027",
+  "name": "ENDO 2027, Endocrine Society Annual Meeting",
+  "area": "Basic science",
+  "group": "Hormone signaling",
+  "relevance": "related",
+  "url": "https://www.endocrine.org/the-latest/endo-2027",
+  "cycle": "2027",
+  "meeting_start": "2027-06-05",
+  "meeting_end": "2027-06-07",
+  "city": "Toronto, Canada",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-14",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Has nuclear receptor and steroid hormone tracks. Handling fee ($99 in 2026). In 2026 late-breaking ran 25 Mar to 21 Apr.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "isct",
+  "short": "ISCT 2027",
+  "name": "ISCT Annual Meeting (International Society for Cell & Gene Therapy)",
+  "area": "Basic science",
+  "group": "Antibodies & cell therapy",
+  "relevance": "other",
+  "url": "https://www.isctglobal.org/isct2027toronto/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-05-12",
+  "meeting_end": "2027-05-15",
+  "city": "Toronto, Canada",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-14",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "asgct",
+  "short": "ASGCT 2027",
+  "name": "ASGCT Annual Meeting (American Society of Gene & Cell Therapy)",
+  "area": "Basic science",
+  "group": "Antibodies & cell therapy",
+  "relevance": "related",
+  "url": "https://annualmeeting.asgct.org/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-05-03",
+  "meeting_end": "2027-05-07",
+  "city": "Philadelphia, PA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-15",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Large cancer immunotherapy and CAR-T track.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "eacr-cancerbio",
+  "short": "EACR Cancer Biology 2027",
+  "name": "EACR Conference: Cancer Biology: Virtual Systems & Beyond",
+  "area": "Basic science",
+  "group": "EACR conferences",
+  "relevance": "other",
+  "url": "https://www.eacr.org/conference/cancer-biology-2027",
+  "cycle": "2027",
+  "meeting_start": "2027-03-16",
+  "meeting_end": "2027-03-18",
+  "city": "Bergamo, Italy",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-18",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Mostly single-cell, spatial omics and computational pathology.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "keystone-tpd",
+  "short": "Keystone Induced Proximity 2027",
+  "name": "Keystone Symposia: Induced Proximity and Targeted Protein Degradation",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "other",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/K32027",
+  "cycle": "2027",
+  "meeting_start": "2027-02-08",
+  "meeting_end": "2027-02-11",
+  "city": "Banff, Canada",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-01-19",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 28 Oct 2026.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "embl-chromatin",
+  "short": "EMBL Chromatin & Epigenetics 2027",
+  "name": "EMBL Conference: Chromatin and Epigenetics",
+  "area": "Basic science",
+  "group": "Epigenetics & chromatin",
+  "relevance": "related",
+  "url": "https://www.embl.org/about/info/course-and-conference-office/events/chr27-01",
+  "cycle": "2027",
+  "meeting_start": "2027-04-27",
+  "meeting_end": "2027-04-29",
+  "city": "Heidelberg, Germany",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-19",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Only on-site registrants can submit. On-site registration closes 16 Mar 2027.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "keystone-spatial",
+  "short": "Keystone Spatial Immunology 2027",
+  "name": "Keystone Symposia: Tissue and Spatial Immunology",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/K52027",
+  "cycle": "2027",
+  "meeting_start": "2027-02-15",
+  "meeting_end": "2027-02-18",
+  "city": "Banff, Canada",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-01-25",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 21 Oct 2026.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "isscr",
+  "short": "ISSCR 2027",
+  "name": "ISSCR Annual Meeting (International Society for Stem Cell Research)",
+  "area": "Basic science",
+  "group": "Models & organoids",
+  "relevance": "other",
+  "url": "https://www.isscr2027.org/abstracts",
+  "cycle": "2027",
+  "meeting_start": "2027-06-15",
+  "meeting_end": "2027-06-18",
+  "city": "San Francisco, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-01-27",
+    "tz": "PT",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-03-31",
+    "tz": "PT",
+    "status": "posted",
+    "note": "Poster only"
+   }
+  ],
+  "note": "Organoid and disease-model work.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "keystone-neuro",
+  "short": "Keystone Cancer Neuroscience 2027",
+  "name": "Keystone Symposia: Cancer Neuroscience: Neural Mechanisms as Therapeutic Targets in Cancer",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "other",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/B52027",
+  "cycle": "2027",
+  "meeting_start": "2027-02-21",
+  "meeting_end": "2027-02-24",
+  "city": "Keystone, CO",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-02-01",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 28 Oct 2026. Possible fit for neuroendocrine prostate cancer.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "eacr-resistance",
+  "short": "EACR Therapy Resistance 2027",
+  "name": "EACR Conference: Overcoming Therapy Resistance: Outsmarting intratumour heterogeneity and plasticity",
+  "area": "Oncology",
+  "group": "EACR conferences",
+  "relevance": "related",
+  "url": "https://www.eacr.org/conference/overcoming-therapy-resistance-2027/introduction",
+  "cycle": "2027",
+  "meeting_start": "2027-04-20",
+  "meeting_end": "2027-04-22",
+  "city": "Lyon, France",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-02-15",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Heterogeneity and lineage plasticity. The travel grant deadline is the same day.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "keystone-metab",
+  "short": "Keystone Tumor & Host Metabolism 2027",
+  "name": "Keystone Symposia: Tumor and Host Metabolism",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "other",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/P12027",
+  "cycle": "2027",
+  "meeting_start": "2027-03-07",
+  "meeting_end": "2027-03-10",
+  "city": "Princeton, NJ",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-02-16",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 12 Nov 2026.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "asco-breakthrough",
+  "short": "ASCO Breakthrough",
+  "name": "ASCO Breakthrough",
+  "area": "Oncology",
+  "group": "Major oncology",
+  "relevance": "other",
+  "url": "https://www.asco.org/breakthrough",
+  "cycle": "2026",
+  "city": "Singapore",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-02-24",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Asia-Pacific meeting, mostly clinical.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "keystone-myeloid",
+  "short": "Keystone Myeloid Cells 2027",
+  "name": "Keystone Symposia: Myeloid Cells: Orchestrators of Immunity in Health, Disease and Therapy",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "other",
+  "url": "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/C32027",
+  "cycle": "2027",
+  "meeting_start": "2027-03-15",
+  "meeting_end": "2027-03-18",
+  "city": "Killarney, Ireland",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-02-23",
+    "time": "11:59 PM",
+    "tz": "MT",
+    "status": "posted"
+   }
+  ],
+  "note": "The short-talk deadline passed on 18 Nov 2026.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "eacr-io",
+  "short": "EACR Immuno-Oncology 2027",
+  "name": "EACR Conference: Defence is the Best Attack: Immuno-Oncology Breakthroughs",
+  "area": "Oncology",
+  "group": "Immunotherapy",
+  "relevance": "related",
+  "url": "https://www.eacr.org/conference/defenceisthebestattack2027",
+  "cycle": "2027",
+  "meeting_start": "2027-05-11",
+  "meeting_end": "2027-05-13",
+  "city": "Barcelona, Spain",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-03-08",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Sessions on tumor-immune plasticity, epigenetics and cell engineering.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "pegs",
+  "short": "PEGS Boston 2027",
+  "name": "PEGS Boston: The Essential Protein & Antibody Engineering Summit",
+  "area": "Basic science",
+  "group": "Antibodies & cell therapy",
+  "relevance": "other",
+  "url": "https://www.pegsummit.com/posters",
+  "cycle": "2027",
+  "meeting_start": "2027-05-10",
+  "meeting_end": "2027-05-14",
+  "city": "Boston, MA",
+  "deadlines": [
+   {
+    "kind": "Poster only",
+    "date": "2027-03-26",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Industry summit. A poster needs full paid registration. ADC and bispecific tracks.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "esmo-tat-asia",
+  "short": "ESMO TAT Asia",
+  "name": "ESMO Targeted Anticancer Therapies Asia Congress",
+  "area": "Oncology",
+  "group": "ESMO",
+  "relevance": "other",
+  "url": "https://www.esmo.org/meeting-calendar",
+  "cycle": "2026",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-03-31",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "2027 meeting dates are from a third-party listing.",
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-06-18",
+   "meeting_end": "2027-06-20",
+   "city": "Hong Kong"
+  }
+ },
+ {
+  "id": "aacr-evolution",
+  "short": "AACR Cancer Evolution 2027",
+  "name": "AACR Special Conference: Cancer Evolution: From Fundamental Mechanisms to Clinical Translation",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-cancer-evolution-2027/",
+  "cycle": "2027",
+  "meeting_start": "2027-06-21",
+  "meeting_end": "2027-06-23",
+  "city": "Toronto, Canada",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-04-06",
+    "tz": "ET",
+    "status": "estimated"
+   }
+  ],
+  "note": "Deadline not posted. The date is a guess: AACR special conferences usually close about 11 weeks before the meeting.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-pathology",
+  "short": "AACR Next-Gen Pathology 2027",
+  "name": "AACR Special Conference: Harnessing the Power of Next Generation Pathology for Cancer Research",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "other",
+  "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-harnessing-the-power-of-next-generation-pathology-for-cancer-research/abstract/",
+  "cycle": "2027",
+  "meeting_start": "2027-07-20",
+  "meeting_end": "2027-07-22",
+  "city": "Calgary, Canada",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-05-04",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-d3",
+  "short": "AACR D3",
+  "name": "AACR Drug Discovery and Development (AACR D3)",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/aacr-drug-discovery-and-development-aacr-d3/",
+  "cycle": "2026",
+  "meeting_start": "2026-07-21",
+  "meeting_end": "2026-07-24",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-05-07",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-07-17",
+   "meeting_end": "2027-07-20",
+   "city": "San Diego, CA"
+  }
+ },
+ {
+  "id": "grc-hdm",
+  "short": "GRC Histone & DNA Modifications",
+  "name": "Gordon Research Conference: Histone and DNA Modifications",
+  "area": "Basic science",
+  "group": "Epigenetics & chromatin",
+  "relevance": "related",
+  "url": "https://www.grc.org/histone-and-dna-modifications-conference/2027/",
+  "cycle": "2027",
+  "meeting_start": "2027-07-11",
+  "meeting_end": "2027-07-16",
+  "city": "Ventura, CA",
+  "deadlines": [
+   {
+    "kind": "Application",
+    "date": "2027-06-13",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "You apply to attend; meetings can fill before the deadline. A Gordon Research Seminar for students and postdocs runs 10-11 Jul.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "eacr-3d",
+  "short": "EACR Goodbye Flat Biology 2027",
+  "name": "EACR Conference: Goodbye Flat Biology: Rethinking cancer in multiple dimensions",
+  "area": "Basic science",
+  "group": "Models & organoids",
+  "relevance": "related",
+  "url": "https://eacr.org/conference/goodbye-flat-biology-2027",
+  "cycle": "2027",
+  "meeting_start": "2027-09-14",
+  "meeting_end": "2027-09-16",
+  "city": "Essen, Germany",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-06-28",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Patient-derived tumour models and ex vivo systems.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "cshl-metastasis",
+  "short": "CSHL Microenvironment & Metastasis 2027",
+  "name": "CSHL Meeting: Biology of Cancer: Microenvironment & Metastasis",
+  "area": "Basic science",
+  "group": "Keystone, Gordon, CSHL",
+  "relevance": "related",
+  "url": "https://meetings.cshl.edu/meetings.aspx?meet=tumbio",
+  "cycle": "2027",
+  "meeting_start": "2027-09-21",
+  "meeting_end": "2027-09-25",
+  "city": "Cold Spring Harbor, NY",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-07-02",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Talks are chosen from abstracts.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "grc-epigenetics",
+  "short": "GRC Epigenetics",
+  "name": "Gordon Research Conference: Epigenetics",
+  "area": "Basic science",
+  "group": "Epigenetics & chromatin",
+  "relevance": "related",
+  "url": "https://www.grc.org/epigenetics-conference/2027/",
+  "cycle": "2027",
+  "meeting_start": "2027-08-01",
+  "meeting_end": "2027-08-06",
+  "city": "Holderness, NH",
+  "deadlines": [
+   {
+    "kind": "Application",
+    "date": "2027-07-04",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "You apply to attend; meetings can fill before the deadline. A Gordon Research Seminar runs 31 Jul to 1 Aug.",
+  "checked": "2026-11-21",
+  "every": 2
+ },
+ {
+  "id": "embl-organoids",
+  "short": "EMBO|EMBL Organoids 2027",
+  "name": "EMBO | EMBL Symposium: Organoids: modelling organ development and disease in 3D",
+  "area": "Basic science",
+  "group": "EMBO & EMBL",
+  "relevance": "other",
+  "url": "https://www.embl.org/about/info/course-and-conference-office/events/ees27-10/",
+  "cycle": "2027",
+  "meeting_start": "2027-10-20",
+  "meeting_end": "2027-10-23",
+  "city": "Heidelberg, Germany",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-07-07",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "note": "Only on-site registrants can submit.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "esmo-asia",
+  "short": "ESMO Asia",
+  "name": "ESMO Asia Congress",
+  "area": "Oncology",
+  "group": "ESMO",
+  "relevance": "other",
+  "url": "https://www.esmo.org/meeting-calendar",
+  "cycle": "2026",
+  "city": "Singapore",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-07-21",
+    "time": "9:00 PM",
+    "tz": "CEST",
+    "status": "posted"
+   }
+  ],
+  "note": "Usually early December. The 2026 date is from a third-party listing.",
+  "checked": "2026-11-21"
+ },
+ {
+  "id": "cshl-immeng",
+  "short": "CSHL Immune Engineering 2027",
+  "name": "CSHL Meeting: Immune Engineering & Cellular Immunotherapy",
+  "area": "Basic science",
+  "group": "Antibodies & cell therapy",
+  "relevance": "related",
+  "url": "https://meetings.cshl.edu/meetings.aspx?meet=immeng",
+  "cycle": "2027",
+  "meeting_start": "2027-10-13",
+  "meeting_end": "2027-10-16",
+  "city": "Cold Spring Harbor, NY",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-07-23",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Engineered T cells and cellular immunotherapy.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-liquid",
+  "short": "AACR Liquid Biopsy 2027",
+  "name": "AACR Special Conference: Liquid Biopsy",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "other",
+  "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-liquid-biopsy/",
+  "cycle": "2027",
+  "meeting_start": "2027-10-14",
+  "meeting_end": "2027-10-17",
+  "city": "Los Angeles, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-08-03",
+    "tz": "ET",
+    "status": "estimated"
+   }
+  ],
+  "note": "Deadline not posted. The date is a guess from other AACR special conferences.",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "cshl-bioeng",
+  "short": "CSHL Tissue Models 2027",
+  "name": "CSHL Meeting: Bioengineered Tissue Systems & Models",
+  "area": "Basic science",
+  "group": "Models & organoids",
+  "relevance": "other",
+  "url": "https://meetings.cshl.edu/meetings.aspx?meet=bioeng",
+  "cycle": "2027",
+  "meeting_start": "2027-10-27",
+  "meeting_end": "2027-10-30",
+  "city": "Cold Spring Harbor, NY",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-08-06",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "aacr-tumorbody",
+  "short": "AACR Tumor-Body Interaction 2027",
+  "name": "AACR Special Conference: Tumor-Body Interaction: Micro- and Macro-Environmental Determinants of Tumorigenesis",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "related",
+  "url": "https://www.aacr.org/meeting/tumor-body-interaction-micro-and-macro-environmental-determinants-of-tumorigenesis/",
+  "cycle": "2027",
+  "meeting_start": "2027-11-03",
+  "meeting_end": "2027-11-06",
+  "city": "San Francisco, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2027-08-24",
+    "tz": "ET",
+    "status": "estimated"
+   }
+  ],
+  "note": "Deadline not posted. The date is based on the last edition (3 Sep 2024).",
+  "checked": "2026-11-21",
+  "once": true
+ },
+ {
+  "id": "esmo-io",
+  "short": "ESMO IO",
+  "name": "ESMO Immuno-Oncology & Advanced Therapies Congress",
+  "area": "Oncology",
+  "group": "ESMO",
+  "relevance": "related",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-immuno-oncology-congress-2026",
+  "cycle": "2026",
+  "meeting_start": "2026-12-14",
+  "meeting_end": "2026-12-16",
+  "city": "London, UK",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-09-22",
+    "time": "9:00 PM",
+    "tz": "CEST",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2026-11-03",
+    "time": "9:00 PM",
+    "tz": "CET",
+    "status": "posted"
+   }
+  ],
+  "checked": "2026-11-21"
+ }
+]
