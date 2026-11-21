@@ -36,19 +36,18 @@
     return pre + fmtShort(v.meeting_start) + (y1 !== y2 ? ', ' + y1 : '') + ' – ' + fmtShort(e) + ', ' + y2;
   }
   function urg(v, now){
-    if(!v.next) return 'u-est';
+    if(!v.next || v.est) return 'u-est';
     const d = v.next.ms - now;
-    if(v.est) return 'u-est';
     if(d <= 7*DAY) return 'u-now';
-    if(d <= 30*DAY) return 'u-soon';
+    if(d <= 14*DAY) return 'u-soon';
     return 'u-later';
   }
   function countParts(ms, now, est){
     const d = ms - now;
-    if(d < 0) return {n:'0', unit:'closed', rest:''};
-    if(d < 48*36e5){ const h = Math.floor(d/36e5), m = Math.floor(d%36e5/6e4); return {n:String(h), unit: h === 1 ? 'hour' : 'hours', rest: `${h} h ${String(m).padStart(2,'0')} m left`}; }
+    if(d < 0) return {n:'0', unit:'closed', unitlong:'closed'};
+    if(d < 48*36e5){ const h = Math.floor(d/36e5), m = Math.floor(d%36e5/6e4); return {n:String(h), unit: h === 1 ? 'hour' : 'hours', unitlong: `${h === 1 ? 'hour' : 'hours'} · ${m} min`}; }
     const days = Math.floor(d/DAY), h = Math.floor(d%DAY/36e5);
-    return {n:(est ? '~' : '') + days, unit: days === 1 ? 'day' : 'days', rest: est ? 'estimated date' : `${days} d ${h} h left`};
+    return {n:(est ? '~' : '') + days, unit: days === 1 ? 'day' : 'days', unitlong: est ? 'days (estimated)' : `${days === 1 ? 'day' : 'days'} · ${h} h`};
   }
   const posted = d => `${fmtDate(d.date)}, ${ADW.parseTime(d.time) ? esc(d.time) + ' ' + esc(d.tz || '') : 'time not posted'}`;
   const kindName = d => ADW.KIND[d.kind] || d.kind || 'Abstract';
@@ -120,8 +119,8 @@
         <a href="${esc('https://outlook.live.com/calendar/addfromweb?url=' + encodeURIComponent(url) + '&name=' + encodeURIComponent('Abstract deadlines'))}" target="_blank" rel="noopener">Outlook.com</a>
         <button type="button" data-copy="${esc(url)}">Copy the calendar address <small>for other apps</small></button></div>`;
     }).join('');
-    return `<details class="pop" id="sub-pop"><summary class="btn">${ICON.cal} Subscribe in your calendar</summary>
-      <div class="panel"><p>This adds a separate calendar called <b>Abstract deadlines</b>. It updates by itself, and each deadline has reminders 7 days and 1 day before (Apple and Outlook). You can hide or remove it any time. Google refreshes it about twice a day.</p>${blocks}</div></details>`;
+    return `<details class="pop" id="sub-pop"><summary class="btn line small">${ICON.cal} Subscribe in your calendar</summary>
+      <div class="panel right"><p>This adds a separate calendar called <b>Abstract deadlines</b>. It updates by itself, and each deadline has reminders 7 days and 1 day before (Apple and Outlook). You can hide or remove it any time. Google refreshes it about twice a day.</p>${blocks}</div></details>`;
   }
 
   /* ---------- icons ---------- */
@@ -138,17 +137,15 @@
     const now = Date.now();
     const views = allViews(now);
     const vis = views.filter(v => matches(v, now));
+    const zone = (() => { try { return new Intl.DateTimeFormat('en-US', {timeZoneName:'long'}).formatToParts(new Date()).find(p => p.type === 'timeZoneName').value.replace(/ (Standard|Daylight) Time$/, ' time'); } catch(e){ return VTZ; } })();
     const root = $('#root');
     root.innerHTML = `
       <header class="top gut"><div class="brand">${ICON.mark}<h1>Abstract Deadline Watch</h1></div>
-        <div class="today">Today ${esc(new Date(now).toLocaleDateString('en-US', {weekday:'short', day:'numeric', month:'short', year:'numeric'}))} · times in your zone (${esc(VTZ.replace(/_/g, ' '))})</div></header>
+        <div class="topr"><span class="today">${esc(new Date(now).toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'}))}<span class="tz"> · ${esc(zone)}</span></span>
+          ${subscribePanel()}<button class="btn quiet small" type="button" id="copy-list">Copy list</button>${canWrite ? '<button class="btn quiet small" type="button" id="add-btn">Add a meeting</button>' : ''}</div></header>
       ${heroHtml(vis, now)}
-      <div class="gut">
-        <div class="fbar" role="search">${filterHtml(views, vis, now)}</div>
-        <div class="tools">${subscribePanel()}<button class="btn quiet" type="button" id="copy-list">Copy this list as text</button>${canWrite ? '<button class="btn line" type="button" id="add-btn">Add a meeting</button>' : ''}</div>
-        <div id="editor-slot"></div>
-        <div id="body">${bodyHtml(vis, now)}</div>
-      </div>
+      <div class="fbar gut" role="search">${filterHtml(views, vis, now)}</div>
+      <div class="gut"><div id="editor-slot"></div><div id="body">${bodyHtml(vis, now)}</div></div>
       ${footHtml()}`;
     if(editingId != null) renderEditor();
     layout();
@@ -160,27 +157,32 @@
     const cl = $('#count-line'); if(cl) cl.textContent = countText(vis, views, now);
     layout();
   }
-  function countText(vis, views){ return `${vis.length} of ${views.length} meetings`; }
+  function countText(vis, views){ return `${vis.length} of ${views.length}`; }
+  const dayDate = s => { const [y,m,d] = s.split('-').map(Number); return new Date(Date.UTC(y, m-1, d)).toLocaleDateString('en-US', {timeZone:'UTC', weekday:'short', month:'short', day:'numeric'}); };
+  const localTime = ms => new Intl.DateTimeFormat('en-US', {timeZone:VTZ, weekday:'short', hour:'numeric', minute:'2-digit', timeZoneName:'short'}).format(new Date(ms));
+  function timeLine(d){ return ADW.parseTime(d.time) ? `${esc(d.time)} ${esc(d.tz || '')}` : '<span class="np">time not posted</span>'; }
+  function sameAsLocal(d){
+    if(!ADW.parseTime(d.time)) return true;
+    try { return ADW.zoneOf(d.tz) === VTZ || new Intl.DateTimeFormat('en-US', {timeZone:ADW.zoneOf(d.tz), timeZoneName:'short'}).format(new Date(d.ms)).split(' ').pop() === new Intl.DateTimeFormat('en-US', {timeZone:VTZ, timeZoneName:'short'}).format(new Date(d.ms)).split(' ').pop(); } catch(e){ return false; }
+  }
 
   function heroHtml(vis, now){
     const pool = vis.filter(v => v.it.relevance !== 'other');
     const hv = pool.find(v => !v.est) || pool[0];
+    const in30 = vis.filter(v => v.next.ms - now <= 30*DAY).length;
     if(!hv) return `<section class="hero"><div class="hero-in gut"><div class="lead"><div class="eyebrow">Next deadline</div><div class="empty">No meetings match these filters.</div></div></div></section>`;
     const d = hv.next, c = countParts(d.ms, now, hv.est), u = urg(hv, now);
     const url = safeUrl(hv.it.url);
-    const in30 = vis.filter(v => v.next.ms - now <= 30*DAY);
-    const later = vis.length - in30.length;
     return `<section class="hero" aria-label="Next deadline"><div class="hero-in gut">
       <div class="lead ${u}">
         <div class="eyebrow">Next deadline${d.kind && d.kind !== 'Abstract' ? ' · ' + esc(kindName(d)) : ''}</div>
-        <div class="count-row"><span class="count" data-ms="${d.ms}" data-est="${hv.est ? 1 : 0}" data-part="n">${esc(c.n)}</span><span class="count-unit" data-ms="${d.ms}" data-est="${hv.est ? 1 : 0}" data-part="unit">${esc(c.unit)}</span></div>
-        <div class="count-rest" data-ms="${d.ms}" data-est="${hv.est ? 1 : 0}" data-part="rest">${esc(c.rest)}</div>
-        <div><div class="mtitle">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener" class="ext">${esc(hv.short)}<span class="sr"> (opens in a new tab)</span></a>` : esc(hv.short)}</div><div class="mfull">${esc(hv.it.name)}</div></div>
-        <div class="when">${posted(d)}${ADW.parseTime(d.time) ? '<br>= ' + esc(fmtLocal(d.ms)) : ''}</div>
+        <div class="count-row"><span class="count" data-ms="${d.ms}" data-est="${hv.est ? 1 : 0}" data-part="n">${esc(c.n)}</span><span class="count-unit" data-ms="${d.ms}" data-est="${hv.est ? 1 : 0}" data-part="unitlong">${esc(c.unitlong)}</span></div>
+        <div class="mtitle">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(hv.short)}&nbsp;<span class="arr" aria-hidden="true">↗</span><span class="sr"> (opens in a new tab)</span></a>` : esc(hv.short)}</div>
+        <div class="mfull">${esc(hv.it.name)}</div>
+        <div class="when"><b>${esc(dayDate(d.date))}</b> · ${timeLine(d)}${sameAsLocal(d) ? '' : ` <span class="muted nw">(${esc(localTime(d.ms))})</span>`}</div>
         <div class="acts">${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Open the abstract page ↗</a>` : ''}${calMenuBtn(hv)}</div>
       </div>
-      <div class="ruler-wrap"><div class="eyebrow">Next 30 days</div><div class="ruler" id="ruler"></div>
-        <div class="stats">${in30.length} deadline${in30.length === 1 ? '' : 's'} in the next 30 days · ${later} later</div></div>
+      <div class="ruler-wrap"><div class="eyebrow rhead"><span>Next 30 days</span><span class="stats">${in30} deadline${in30 === 1 ? '' : 's'} · ${vis.length - in30} later</span></div><div class="ruler" id="ruler"></div></div>
     </div></section>`;
   }
   function calMenuBtn(v){
@@ -193,132 +195,126 @@
     const inArea = base.filter(v => F.area === 'All' || v.it.area === F.area);
     const groups = [...new Set(inArea.map(v => v.it.group).filter(Boolean))].sort();
     const gchips = (F.area !== 'All' && groups.length > 1) ? [`<button class="tog" type="button" data-group="" aria-pressed="${!F.group}">All groups</button>`].concat(groups.map(g => `<button class="tog" type="button" data-group="${esc(g)}" aria-pressed="${F.group === g}">${esc(g)}</button>`)).join('') : '';
-    const nOther = views.filter(v => v.it.relevance === 'other').length;
     const win = WINS.map(([k, l]) => `<button type="button" data-win="${k}" aria-pressed="${F.win === k}">${l}</button>`).join('');
-    return `<label class="search">${ICON.search}<span class="sr">Search meetings</span><input id="q" type="search" placeholder="Search a meeting, city or topic" value="${esc(F.q)}" autocomplete="off"></label>
+    return `<div class="frow"><label class="search">${ICON.search}<span class="sr">Search meetings</span><input id="q" type="search" placeholder="${matchMedia('(max-width:44em)').matches ? 'Search' : 'Search a meeting, city or topic'}" value="${esc(F.q)}" autocomplete="off"><span class="count-line" id="count-line">${countText(vis, views, now)}</span></label>
       <div class="seg" role="group" aria-label="Field">${seg}</div>
       <div class="seg" role="group" aria-label="Deadline within">${win}</div>
       <button class="tog" type="button" id="starred" aria-pressed="${F.starred}">★ Starred${stars.size ? ' (' + stars.size + ')' : ''}</button>
-      ${nOther ? `<button class="tog" type="button" id="more" aria-pressed="${F.more}">Show less related (${nOther})</button>` : ''}
-      <span class="count-line" id="count-line">${countText(vis, views, now)}</span>
-      ${(F.q || F.area !== 'All' || F.group || F.win !== 'all' || F.starred || F.more) ? '<button class="linkbtn" type="button" id="clear">Clear filters</button>' : ''}
-      <div class="groups" role="group" aria-label="Group">${gchips}</div>`;
+      <button class="tog" type="button" id="more" aria-pressed="${F.more}">Show all ${views.length}</button>
+      ${(F.q || F.area !== 'All' || F.group || F.win !== 'all' || F.starred || F.more) ? '<button class="linkbtn" type="button" id="clear">Clear</button>' : ''}</div>
+      ${gchips ? `<div class="groups" role="group" aria-label="Group">${gchips}</div>` : ''}`;
   }
 
-  function axisRange(vis, now){
-    const A = now - 7*DAY;
-    let B = now + 300*DAY;
-    vis.forEach(v => { const e = v.meeting_end || v.meeting_start; if(e){ const [y,m,d] = e.split('-').map(Number); B = Math.max(B, Date.UTC(y, m-1, d) + DAY); } });
-    B = Math.min(B, now + 560*DAY);
-    return [A, B];
-  }
-  function monthsBetween(A, B){
-    const out = []; const s = new Date(A); let y = s.getUTCFullYear(), m = s.getUTCMonth() + 1;
-    while(true){ if(m > 11){ m = 0; y++; } const t = Date.UTC(y, m, 1); if(t > B) break; out.push({t, y, m}); m++; }
-    return out;
-  }
   function bodyHtml(vis, now){
     if(!vis.length) return `<div class="empty">No meetings match these filters. <button class="linkbtn" type="button" id="clear2">Clear filters</button></div>`;
-    const [A, B] = axisRange(vis, now);
-    const pct = ms => Math.max(0, Math.min(100, (ms - A) / (B - A) * 100));
-    const months = monthsBetween(A, B);
-    const mlines = months.map(o => `<i class="ml${o.m === 0 ? ' y' : ''}" style="left:${pct(o.t).toFixed(2)}%"></i>`).join('') + `<i class="tl" style="left:${pct(now).toFixed(2)}%"></i>`;
-    const axis = months.map((o, i) => `<span data-mi="${i}" class="${o.m === 0 || i === 0 ? 'yr' : ''}" style="left:${pct(o.t + 15*DAY).toFixed(2)}%">${new Date(o.t).toLocaleDateString('en-US', {timeZone:'UTC', month:'short'})}${o.m === 0 || i === 0 ? ' ' + String(o.y).slice(2).padStart(3, "'") : ''}</span>`).join('');
-    let html = `<div class="ledger" id="ledger"><div class="lhead"><div class="daysh">Left</div><div>Meeting</div><div>Deadline</div><div class="axis" id="axis" aria-hidden="true">${axis}</div><div class="meeth">Meeting dates</div><div></div></div>`;
-    let curM = '', i = 0;
+    let html = `<div class="ledger" id="ledger"><div class="lhead"><div class="daysh">Days</div><div class="mh">Meeting</div><div>Deadline</div><div class="meeth">Dates &amp; place</div><div></div></div>`;
     const groups = {};
     vis.forEach(v => { const k = new Date(v.next.ms).toLocaleDateString('en-US', {timeZone:VTZ, month:'long', year:'numeric'}); (groups[k] = groups[k] || []).push(v); });
     Object.keys(groups).forEach(k => {
-      html += `<div class="mrow"><div><h3>${esc(k)}</h3><span class="n">${groups[k].length} deadline${groups[k].length === 1 ? '' : 's'}</span></div></div>`;
-      groups[k].forEach(v => { html += rowHtml(v, now, pct, mlines, i++); });
+      html += `<div class="mrow"><h3>${esc(k)}</h3><span class="n">${groups[k].length}</span></div>`;
+      groups[k].forEach(v => { html += rowHtml(v, now); });
     });
     return html + '</div>';
   }
-  function rowHtml(v, now, pct, mlines, i){
+  function rowHtml(v, now){
     const it = v.it, d = v.next, u = urg(v, now), c = countParts(d.ms, now, v.est);
     const url = safeUrl(it.url), fa = ACLS[it.area] || 'onc';
-    const name = url ? `<a href="${esc(url)}" target="_blank" rel="noopener" class="ext">${esc(v.short)}<span class="sr"> (opens in a new tab)</span></a>` : esc(v.short);
-    const others = v.ds.filter(x => x !== d);
-    const otherHtml = others.length ? `<div class="other">${others.map(x => `${x.ms < now ? '<s>' : ''}${esc(kindName(x))}: ${esc(fmtShort(x.date))}${ADW.parseTime(x.time) ? ', ' + esc(x.time) + ' ' + esc(x.tz || '') : ''}${x.ms < now ? '</s> closed' : ''}`).join('<br>')}</div>` : '';
-    const closed = v.lastClosed ? `<div class="closed">Last deadline closed ${esc(fmtDate(v.lastClosed.date))}. Next date is estimated.</div>` : '';
-    const ms0 = v.meeting_start ? (() => { const [y,m,dd] = v.meeting_start.split('-').map(Number); return Date.UTC(y, m-1, dd); })() : null;
-    const ms1 = v.meeting_end ? (() => { const [y,m,dd] = v.meeting_end.split('-').map(Number); return Date.UTC(y, m-1, dd) + DAY; })() : (ms0 ? ms0 + DAY : null);
-    const dx = pct(d.ms);
-    let track = `<div class="track f-${fa} ${u}" aria-hidden="true" style="--i:${i}">${mlines}`;
-    v.ds.filter(x => x !== d && x.ms >= now).forEach(x => { track += `<i class="dot sub" style="left:${pct(x.ms).toFixed(2)}%"></i>`; });
-    if(ms0){ const mx = pct(ms0); track += `<i class="lead" style="left:${dx.toFixed(2)}%;width:${Math.max(0, mx - dx).toFixed(2)}%"></i><i class="bar${v.meeting_known ? '' : ' est'}" style="left:${mx.toFixed(2)}%;width:max(4px,${Math.max(0, pct(ms1) - mx).toFixed(2)}%)"></i>`; }
-    track += `<i class="dot${v.est ? ' est' : ''}" style="left:${dx.toFixed(2)}%"></i></div>`;
-    const meet = `${esc(meetRange(v))}${v.city ? `<div class="city">${esc(v.city)}</div>` : ''}`;
-    const tags = [`<span class="tag">${esc(it.group || it.area)}</span>`];
-    if(d.kind && d.kind !== 'Abstract') tags.unshift(`<span class="tag kind">${esc(kindName(d))}</span>`);
-    if(v.est) tags.push(`<span class="tag est">estimated${d.basis ? ' from ' + esc(d.basis.slice(0, 4)) : ''}</span>`);
+    const name = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(v.short)}<span class="arr" aria-hidden="true">&nbsp;↗</span><span class="sr"> (opens in a new tab)</span></a>` : esc(v.short);
+    const upcoming = v.ds.filter(x => x !== d && x.ms >= now);
+    const closedNow = v.ds.filter(x => x.ms < now);
+    const tags = [];
+    if(d.kind && d.kind !== 'Abstract') tags.push(`<span class="tag kind">${esc(kindName(d))}</span>`);
+    if(v.est) tags.push(`<span class="tag est">Estimated${d.basis ? ' from ' + esc(d.basis.slice(0, 4)) : ''}</span>`);
+    tags.push(`<span class="tag">${esc(it.group || it.area)}</span>`);
+    const noteBits = [];
+    if(closedNow.length) noteBits.push(closedNow.map(x => `${kindName(x)} closed ${fmtShort(x.date)}.`).join(' '));
+    if(v.lastClosed) noteBits.push(`Last deadline closed ${fmtShort(v.lastClosed.date)}, ${v.lastClosed.date.slice(0, 4)}.`);
+    if(it.note) noteBits.push(it.note);
+    const note = noteBits.join(' ');
+    const full = it.name && it.name !== it.short && it.name !== v.short ? it.name : '';
     return `<article class="lrow ${u}" id="${esc(it.id)}" tabindex="-1">
-      <div class="days" data-ms="${d.ms}" data-est="${v.est ? 1 : 0}" data-part="days"><b>${esc(c.n)}</b><small>${esc(c.unit)}</small></div>
-      <div class="mcell"><div class="mline"><button class="star" type="button" data-star="${esc(it.id)}" aria-pressed="${stars.has(it.id)}" aria-label="Star ${esc(v.short)}">★</button><span class="glyph g-${fa}" title="${esc(it.area)}" aria-label="${esc(it.area)}">${GLYPH[it.area] || ''}</span><h4 class="mname" style="margin:0">${name}</h4></div>
-        <div class="mfull">${esc(it.name)}</div><div class="tags">${tags.join('')}</div><div class="meet-inline">${esc(meetRange(v))}${v.city ? ' · ' + esc(v.city) : ''}</div></div>
-      <div class="dl">${posted(d)}${ADW.parseTime(d.time) ? `<div class="loc">= ${esc(fmtLocal(d.ms))}</div>` : ''}${otherHtml}</div>
-      ${track}
-      <div class="meet">${meet}</div>
+      <div class="days" data-ms="${d.ms}" data-est="${v.est ? 1 : 0}" data-part="days">${daysHtml(c)}</div>
+      <div class="mcell">
+        <div class="mark"><button class="star" type="button" data-star="${esc(it.id)}" aria-pressed="${stars.has(it.id)}" aria-label="Star ${esc(v.short)}">★</button><span class="glyph g-${fa}" title="${esc(it.area)}">${GLYPH[it.area] || ''}</span></div>
+        <div class="mbody">
+          <div class="mline"><h4 class="mname">${name}</h4>${full ? `<span class="mfull" title="${esc(full)}">${esc(full)}</span>` : ''}</div>
+          <div class="tags">${tags.join('')}</div>
+          <div class="meet-inline">${esc(meetRange(v))}${v.city ? ' · ' + esc(v.city) : ''}</div>
+          ${note ? `<p class="note" title="${esc(note)}">${esc(note)}</p>` : ''}
+        </div>
+      </div>
+      <div class="dl"><div class="d1"><b>${esc(dayDate(d.date))}</b> <span class="t">${timeLine(d)}</span></div>
+        ${sameAsLocal(d) ? '' : `<div class="loc">${esc(localTime(d.ms))}</div>`}
+        ${upcoming.map(x => `<div class="other">${esc(kindName(x))} · ${esc(fmtShort(x.date))}</div>`).join('')}</div>
+      <div class="meet">${esc(meetRange(v))}${v.city ? `<div class="city">${esc(v.city)}</div>` : ''}</div>
       <div class="racts">${calMenu(v, true)}<button class="ibtn" type="button" data-share="${esc(it.id)}" title="Copy a link to this meeting" aria-label="Copy a link to ${esc(v.short)}">${ICON.link}</button>${canWrite ? `<button class="ibtn" type="button" data-edit="${esc(it.id)}" title="Edit" aria-label="Edit ${esc(v.short)}">${ICON.edit}</button>` : ''}</div>
-      ${(it.note || closed) ? `<div class="note">${closed}${esc(it.note || '')}</div>` : ''}
     </article>`;
   }
+  function daysHtml(c){ return `<b>${esc(c.n)}</b><small>${esc(c.unit)}</small>`; }
   function footHtml(){
     return `<footer class="foot gut">
       <div class="legend"><span><b class="g-uro">■</b> Urology</span><span><b class="g-onc">●</b> Oncology</span><span><b class="g-basic">▲</b> Basic science</span>
-        <span><i style="background:var(--now)"></i>7 days or less</span><span><i style="background:var(--soon)"></i>30 days or less</span><span><i style="border:2px dashed var(--muted)"></i>Estimated</span>
-        <span>Dot = deadline · bar = meeting</span></div>
+        <span><i style="background:var(--now)"></i>7 days or less</span><span><i style="background:var(--soon)"></i>14 days or less</span><span><i class="estdot"></i>Estimated</span></div>
       <div><p>Every date links to the meeting's own page. <b>Estimated</b> means the new date is not posted yet; the page shows last year's date moved forward one year. When a deadline passes, the meeting moves to next year's expected date by itself. When no time is posted, the countdown runs to the end of that day in the organizer's time zone.${META.checked ? ` Dates last checked ${esc(META.checked)}.` : ''}</p>${META.creditName ? `<p class="credit">Made by ${META.creditUrl ? `<a href="${esc(META.creditUrl)}" target="_blank" rel="noopener">${esc(META.creditName)}</a>` : esc(META.creditName)}${META.repo ? ` · <a href="${esc(META.repo)}" target="_blank" rel="noopener">source on GitHub</a>` : ''}</p>` : ''}</div>
     </footer>`;
   }
 
-  /* ---------- after layout: ruler labels, axis thinning ---------- */
+  /* ---------- after layout: ruler labels without collisions ---------- */
   function layout(){
     const r = $('#ruler');
-    if(r){
-      const now = Date.now();
-      const W = r.clientWidth;
-      const vis = allViews(now).filter(v => matches(v, now));
-      const marks = [];
-      vis.forEach(v => v.ds.forEach(d => { if(d.ms >= now && d.ms - now <= 30*DAY) marks.push({v, d}); }));
-      marks.sort((a, b) => a.d.ms - b.d.ms);
-      let html = '<div class="base"></div><div class="todayline"></div><div class="todaylbl">Today</div>';
-      for(let k = 7; k <= 28; k += 7){ const x = k/30*W; const dt = new Date(now + k*DAY); html += `<span class="wk" style="left:${x}px">${dt.toLocaleDateString('en-US', {month:'short', day:'numeric'})}</span>`; }
-      r.innerHTML = html;
-      const lanes = [], laneH = 24, maxL = 4, baseY = 46;
-      marks.forEach(m => {
-        const x = (m.d.ms - now) / (30*DAY) * W;
-        const mk = document.createElement('i');
-        mk.className = 'mk ' + urg(m.v, now) + (m.v.est ? ' est' : '');
-        mk.style.left = x + 'px';
-        r.appendChild(mk);
-        const a = document.createElement('a');
-        a.className = 'lbl'; a.href = '#' + m.v.it.id;
-        a.textContent = m.v.short.replace(/ 20\d\d$/, '') + (m.d.kind && m.d.kind !== 'Abstract' ? ' (' + m.d.kind.toLowerCase() + ')' : '');
-        r.appendChild(a);
+    if(!r) return;
+    const now = Date.now();
+    const W = r.clientWidth;
+    const vis = allViews(now).filter(v => matches(v, now));
+    const marks = [];
+    vis.forEach(v => v.ds.forEach(d => { if(d.ms >= now && d.ms - now <= 30*DAY) marks.push({v, d}); }));
+    marks.sort((a, b) => a.d.ms - b.d.ms);
+    let html = '<div class="base"></div><div class="todayline"></div><div class="todaylbl">Today</div>';
+    for(let k = 7; k <= 28; k += 7){ const x = k/30*W; const dt = new Date(now + k*DAY); html += `<span class="wk" style="left:${x}px">${dt.toLocaleDateString('en-US', {month:'short', day:'numeric'})}</span>`; }
+    r.innerHTML = html;
+    const placed = [], laneH = 26, baseY = 44, gap = 10, maxL = matchMedia('(max-width:44em)').matches ? 0 : 5;
+    let topLane = -1;
+    let pend = [];
+    const fits = (left, w, x, L) => left >= 0 && left + w <= W &&
+      !(L === 0 && pend.some(px => px >= left - 4 && px <= left + w + 4)) &&
+      !placed.some(p => p.lane === L && !(left >= p.right + gap || left + w <= p.left - gap)) &&
+      !placed.some(p => p.lane > L && p.x >= left - 4 && p.x <= left + w + 4) &&
+      !placed.some(p => p.lane < L && x >= p.left - 4 && x <= p.right + 4);
+    const xs = marks.map(m => (m.d.ms - now) / (30*DAY) * W);
+    marks.slice().reverse().forEach((m, ri) => {
+      const x = (m.d.ms - now) / (30*DAY) * W;
+      pend = xs.slice(0, marks.length - 1 - ri).filter(px => Math.abs(px - x) > 1);
+      const mk = document.createElement('i');
+      mk.className = 'mk ' + urg(m.v, now) + (m.v.est ? ' est' : '');
+      mk.style.left = x + 'px';
+      mk.title = m.v.short;
+      r.appendChild(mk);
+      if(!maxL) return;
+      const a = document.createElement('a');
+      a.className = 'lbl'; a.href = '#' + m.v.it.id;
+      const base = m.v.short.replace(/ 20\d\d$/, '');
+      const texts = m.d.kind && m.d.kind !== 'Abstract' ? [base + ' (' + kindName(m.d).toLowerCase().replace(' abstract', '') + ')', base] : [base];
+      r.appendChild(a);
+      let spot = null;
+      for(const t of texts){
+        a.textContent = t;
         const w = a.offsetWidth;
-        let left = Math.min(Math.max(x - 6, 0), W - w);
-        let lane = lanes.findIndex(rt => left >= rt + 10);
-        if(lane === -1){ if(lanes.length >= maxL){ a.remove(); return; } lane = lanes.push(-1e9) - 1; }
-        lanes[lane] = left + w;
-        const y = baseY + lane * laneH;
-        a.style.left = left + 'px'; a.style.bottom = y + 'px';
-        const ldr = document.createElement('i'); ldr.className = 'ldr';
-        ldr.style.left = x + 'px'; ldr.style.bottom = '38px'; ldr.style.height = (y - 38) + 'px';
-        r.appendChild(ldr);
-      });
-      if(!marks.length){ const s = document.createElement('span'); s.className = 'lbl more'; s.style.left = '12px'; s.style.bottom = '50px'; s.textContent = 'No deadlines in the next 30 days.'; r.appendChild(s); }
-    }
-    const ax = $('#axis');
-    if(ax){
-      const sp = [...ax.querySelectorAll('span')];
-      sp.forEach(s => s.style.visibility = 'visible');
-      if(sp.length > 1){
-        const per = ax.clientWidth / sp.length;
-        const step = per < 30 ? 3 : per < 44 ? 2 : 1;
-        sp.forEach((s, i) => { if(i % step && !s.classList.contains('yr')) s.style.visibility = 'hidden'; });
+        for(let L = 0; L < maxL && !spot; L++){
+          for(const left of [x - 6, x - w + 6]){ if(fits(left, w, x, L)){ spot = {left, w, L}; break; } }
+        }
+        if(spot) break;
       }
-    }
+      if(!spot){ a.remove(); return; }
+      placed.push({lane: spot.L, left: spot.left, right: spot.left + spot.w, x});
+      topLane = Math.max(topLane, spot.L);
+      const y = baseY + spot.L * laneH;
+      a.style.left = spot.left + 'px'; a.style.bottom = y + 'px';
+      const ldr = document.createElement('i'); ldr.className = 'ldr';
+      ldr.style.left = x + 'px'; ldr.style.bottom = '36px'; ldr.style.height = Math.max(0, y - 36) + 'px';
+      r.appendChild(ldr);
+    });
+    if(maxL) r.style.height = Math.max(110, baseY + (topLane + 1) * laneH + 30) + 'px';
+    if(!marks.length){ const s = document.createElement('span'); s.className = 'lbl more'; s.style.left = '12px'; s.style.bottom = '50px'; s.textContent = 'No deadlines in the next 30 days.'; r.appendChild(s); }
   }
 
   /* ---------- live countdown: text only, never a full redraw ---------- */
@@ -329,7 +325,7 @@
       const ms = +el.dataset.ms, est = el.dataset.est === '1';
       if(ms < now) crossed = true;
       const c = countParts(ms, now, est);
-      if(el.dataset.part === 'days'){ el.innerHTML = `<b>${esc(c.n)}</b><small>${esc(c.unit)}</small>`; }
+      if(el.dataset.part === 'days'){ el.innerHTML = daysHtml(c); }
       else el.textContent = c[el.dataset.part];
     });
     if(crossed && editingId == null && !document.querySelector('details.pop[open]')) render();

@@ -2110,5 +2110,36 @@
    }
   ],
   "checked": "2026-11-21"
+ },
+ {
+  "id": "aacr-surfacesome",
+  "short": "AACR ADC & Surfacesome 2028",
+  "name": "AACR Special Conference: Antibody Drug Conjugates / Targeting the Surfacesome",
+  "area": "Oncology",
+  "group": "AACR conferences",
+  "relevance": "core",
+  "url": "https://www.aacr.org/meeting/aacr-special-conference-in-cancer-research-antibody-drug-conjugates-targeting-the-surfacesome/",
+  "cycle": "2028",
+  "meeting_start": "2028-03-23",
+  "meeting_end": "2028-03-26",
+  "city": "San Diego, CA",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2028-01-04",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "estimated"
+   }
+  ],
+  "note": "Deadline not posted yet. AACR special conferences usually close about 11 weeks before the meeting, so expect early January 2028. The meeting page has a sign-up for updates. Cochairs: Raffaele Colombo, Patricia LoRusso, Greg Thurber.",
+  "once": true,
+  "checked": "2026-11-21",
+  "tags": [
+   "ADC",
+   "surface proteins",
+   "surfaceome",
+   "antibody"
+  ]
  }
 ]
