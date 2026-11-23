@@ -92,7 +92,7 @@
    }
   ],
   "note": "Co-sponsored by ASCO, ASTRO and SUO.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "suo",
@@ -121,7 +121,7 @@
    }
   ],
   "note": "Abstracts were due 5 Aug in 2025 and 2026. Late-breaking was 15 Oct 2026 (in 2025 the deadline was extended to 15 Oct). No time of day is posted.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "sbur",
@@ -144,7 +144,7 @@
    }
   ],
   "note": "The deadline day changes: 18 Aug in 2025, 3 Aug in 2026 (from the UW-Madison CAIRIBU listing). Submissions go through Oxford Abstracts.",
-  "checked": "2026-11-21",
+  "checked": "2026-11-22",
   "next_cycle": {
    "cycle": "2027",
    "meeting_start": "2027-11-11",
@@ -233,7 +233,7 @@
    }
   ],
   "note": "Abstracts are published in European Urology Open Science. EMUC26 included the ESOU (UROONCO) meeting.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "apcc",
@@ -280,7 +280,7 @@
    }
   ],
   "note": "Encore abstracts allowed.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "esmo-gu-asia",
@@ -304,7 +304,7 @@
    }
   ],
   "note": "Has a prostate cancer category.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "ikcs-eu",
@@ -325,7 +325,7 @@
    }
   ],
   "note": "A placeholder is due on the same day.",
-  "checked": "2026-11-21",
+  "checked": "2026-11-22",
   "next_cycle": {
    "cycle": "2027",
    "meeting_start": "2027-04-15",
@@ -488,7 +488,7 @@
    }
   ],
   "note": "2027 city and dates not posted.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "ncsaua",
@@ -556,7 +556,7 @@
    }
   ],
   "note": "14 Mar in both 2025 and 2026.",
-  "checked": "2026-11-21",
+  "checked": "2026-11-22",
   "next_cycle": {
    "cycle": "2027",
    "meeting_start": "2027-09-09",
@@ -639,7 +639,7 @@
     "status": "posted"
    }
   ],
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "erus",
@@ -687,7 +687,7 @@
     "status": "posted"
    }
   ],
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "wcet",
@@ -696,7 +696,7 @@
   "area": "Urology",
   "group": "Robotics & endourology",
   "relevance": "other",
-  "url": "https://www.endourology.org/",
+  "url": "https://wcetmeeting.com/",
   "cycle": "2026",
   "deadlines": [
    {
@@ -706,7 +706,35 @@
     "status": "posted"
    }
   ],
-  "checked": "2026-11-21"
+  "checked": "2026-11-22",
+  "meeting_start": "2026-12-14",
+  "meeting_end": "2026-12-18",
+  "city": "Buenos Aires, Argentina",
+  "note": "Abstracts opened 1 Apr 2026. The 2026 meeting was moved to December."
+ },
+ {
+  "id": "eus",
+  "short": "EUS",
+  "name": "Engineering and Urology Society Annual Meeting",
+  "area": "Urology",
+  "group": "Robotics & endourology",
+  "relevance": "other",
+  "url": "https://engineering-urology.org/",
+  "cycle": "2026",
+  "meeting_start": "2026-05-17",
+  "meeting_end": "2026-05-17",
+  "city": "Washington, DC",
+  "deadlines": [
+   {
+    "kind": "Abstract",
+    "date": "2026-04-02",
+    "time": "11:59 PM",
+    "tz": "ET",
+    "status": "posted"
+   }
+  ],
+  "note": "Held on the Sunday of the AUA Annual Meeting. One-page abstract on the society’s Word template; submissions were open 24 Feb to 2 Apr 2026.",
+  "checked": "2026-11-22"
  },
  {
   "id": "jua",
@@ -729,7 +757,7 @@
    }
   ],
   "note": "Takes English abstracts. Has an international award with a travel grant.",
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "chinese-ua",
@@ -1134,7 +1162,7 @@
   "area": "Oncology",
   "group": "Imaging & radiation",
   "relevance": "related",
-  "url": "https://eanm.org/congress-scientific-events/eanm26",
+  "url": "https://eanm.org/congress-scientific-events/eanm27/",
   "cycle": "2026",
   "deadlines": [
    {
@@ -1145,8 +1173,14 @@
     "status": "posted"
    }
   ],
-  "note": "In 2026 the deadline was extended to 3 May.",
-  "checked": "2026-11-21"
+  "note": "In 2026 the deadline was extended to 3 May. EANM’27 abstract submission opens on 1 Mar 2027.",
+  "checked": "2026-11-22",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-10-09",
+   "meeting_end": "2027-10-13",
+   "city": "Hamburg, Germany"
+  }
  },
  {
   "id": "astro-rpt",
@@ -1169,7 +1203,7 @@
     "status": "posted"
    }
   ],
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "keystone-epi",
@@ -1667,8 +1701,16 @@
     "status": "posted"
    }
   ],
-  "note": "Asia-Pacific meeting, mostly clinical.",
-  "checked": "2026-11-21"
+  "note": "Asia-Pacific meeting, mostly clinical. The 2026 call opened on 4 Dec 2025.",
+  "checked": "2026-11-22",
+  "meeting_start": "2026-06-25",
+  "meeting_end": "2026-06-27",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-06-24",
+   "meeting_end": "2027-06-26",
+   "city": "Singapore"
+  }
  },
  {
   "id": "keystone-myeloid",
@@ -1744,29 +1786,26 @@
  },
  {
   "id": "esmo-tat-asia",
-  "short": "ESMO TAT Asia",
+  "short": "ESMO TAT Asia 2027",
   "name": "ESMO Targeted Anticancer Therapies Asia Congress",
   "area": "Oncology",
   "group": "ESMO",
   "relevance": "other",
-  "url": "https://www.esmo.org/meeting-calendar",
-  "cycle": "2026",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-targeted-anticancer-therapies-asia-congress-2027",
+  "cycle": "2027",
   "deadlines": [
    {
     "kind": "Abstract",
-    "date": "2026-03-31",
-    "tz": "CET",
+    "date": "2027-03-30",
+    "time": "12:00 PM",
+    "tz": "CEST",
     "status": "posted"
    }
   ],
-  "note": "2027 meeting dates are from a third-party listing.",
-  "checked": "2026-11-21",
-  "next_cycle": {
-   "cycle": "2027",
-   "meeting_start": "2027-06-18",
-   "meeting_end": "2027-06-20",
-   "city": "Hong Kong"
-  }
+  "checked": "2026-11-22",
+  "meeting_start": "2027-06-18",
+  "meeting_end": "2027-06-20",
+  "city": "Hong Kong"
  },
  {
   "id": "aacr-evolution",
@@ -1971,20 +2010,35 @@
   "area": "Oncology",
   "group": "ESMO",
   "relevance": "other",
-  "url": "https://www.esmo.org/meeting-calendar",
+  "url": "https://www.esmo.org/meeting-calendar/esmo-asia-congress-2027",
   "cycle": "2026",
   "city": "Singapore",
   "deadlines": [
    {
     "kind": "Abstract",
     "date": "2026-07-21",
-    "time": "9:00 PM",
+    "time": "12:00 PM",
+    "tz": "CEST",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2026-10-06",
+    "time": "12:00 PM",
     "tz": "CEST",
     "status": "posted"
    }
   ],
-  "note": "Usually early December. The 2026 date is from a third-party listing.",
-  "checked": "2026-11-21"
+  "note": "Usually early December.",
+  "checked": "2026-11-22",
+  "meeting_start": "2026-12-04",
+  "meeting_end": "2026-12-06",
+  "next_cycle": {
+   "cycle": "2027",
+   "meeting_start": "2027-12-03",
+   "meeting_end": "2027-12-05",
+   "city": "Singapore"
+  }
  },
  {
   "id": "cshl-immeng",
@@ -2109,7 +2163,7 @@
     "status": "posted"
    }
   ],
-  "checked": "2026-11-21"
+  "checked": "2026-11-22"
  },
  {
   "id": "aacr-surfacesome",
