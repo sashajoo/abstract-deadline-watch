@@ -141,6 +141,7 @@
     const root = $('#root');
     root.innerHTML = `
       <header class="top gut"><div class="brand">${ICON.mark}<h1>Abstract Deadline Watch</h1></div>
+        ${META.creditName ? `<p class="byline">Made by ${META.creditUrl ? `<a href="${esc(META.creditUrl)}" target="_blank" rel="noopener">${esc(META.creditName)}</a>` : esc(META.creditName)}</p>` : ''}
         <div class="topr"><span class="today">${esc(new Date(now).toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'}))}<span class="tz"> · ${esc(zone)}</span></span>
           ${subscribePanel()}<button class="btn quiet small" type="button" id="copy-list">Copy list</button>${canWrite ? '<button class="btn quiet small" type="button" id="add-btn">Add a meeting</button>' : ''}</div></header>
       ${heroHtml(vis, now)}

@@ -54,6 +54,10 @@ button{font:inherit;color:inherit}
 .brand svg{width:28px;height:28px;flex:none}
 h1{margin:0;font:800 1.375rem/1.1 var(--display);font-variation-settings:"wdth" 112;letter-spacing:-.005em}
 .topr{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.byline{flex:1 1 auto;margin:0;text-align:center;font-size:.8125rem;color:var(--muted)}
+.byline a{color:var(--ink-2);text-decoration:none}
+.byline a:hover{text-decoration:underline}
+@media (max-width:68em){.byline{order:3;flex-basis:100%;text-align:left;margin-top:-6px}}
 .today{font-size:.8125rem;color:var(--muted);margin-right:6px}
 
 /* hero */
@@ -227,6 +231,7 @@ details.pop > summary::-webkit-details-marker{display:none}
   .note{text-align:left}
   .seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;width:100%}
   .seg button{justify-content:center;border-bottom:1px solid var(--rule)}
+  .byline{order:0;flex-basis:100%;text-align:left;margin-top:-6px}
   .topr{width:100%}
   .today{flex-basis:100%}
   .note{display:block;-webkit-line-clamp:unset}
