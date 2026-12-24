@@ -242,23 +242,20 @@
   "area": "Urology",
   "group": "Uro-oncology",
   "relevance": "related",
-  "url": "https://www.prostatecancerconference.org.au/",
-  "cycle": "2026",
+  "url": "https://www.prostatecancerconference.org.au/2027-call-for-abstracts",
+  "cycle": "2027",
   "deadlines": [
    {
     "kind": "Abstract",
-    "date": "2026-04-20",
+    "date": "2027-02-26",
     "tz": "AEST",
     "status": "posted"
    }
   ],
-  "checked": "2026-11-21",
-  "next_cycle": {
-   "cycle": "2027",
-   "meeting_start": "2027-08-12",
-   "meeting_end": "2027-08-14",
-   "city": "Brisbane, Australia"
-  }
+  "checked": "2026-12-23",
+  "meeting_start": "2027-08-12",
+  "meeting_end": "2027-08-14",
+  "city": "Brisbane, Australia"
  },
  {
   "id": "gps-admetech",
@@ -469,26 +466,22 @@
   "area": "Urology",
   "group": "General urology",
   "relevance": "related",
-  "url": "https://www.siu-urology.org/congress-2026/abstracts",
-  "cycle": "2026",
+  "url": "https://www.siu-urology.org/congress-2026/2027-abstract-submission",
+  "cycle": "2027",
   "deadlines": [
    {
     "kind": "Abstract",
-    "date": "2026-03-25",
-    "time": "11:59 PM",
-    "tz": "ET",
-    "status": "posted"
-   },
-   {
-    "kind": "Late-breaking",
-    "date": "2026-09-30",
+    "date": "2027-03-17",
     "time": "11:59 PM",
     "tz": "ET",
     "status": "posted"
    }
   ],
-  "note": "2027 city and dates not posted.",
-  "checked": "2026-11-22"
+  "note": "Late-breaking deadline for 2027 not posted (30 Sep in 2026).",
+  "checked": "2026-12-23",
+  "meeting_start": "2027-10-20",
+  "meeting_end": "2027-10-23",
+  "city": "Hong Kong"
  },
  {
   "id": "ncsaua",
@@ -556,12 +549,12 @@
    }
   ],
   "note": "14 Mar in both 2025 and 2026.",
-  "checked": "2026-11-22",
+  "checked": "2026-12-23",
   "next_cycle": {
    "cycle": "2027",
    "meeting_start": "2027-09-09",
    "meeting_end": "2027-09-11",
-   "city": "Roanoke, VA"
+   "city": "Baltimore, MD"
   }
  },
  {
@@ -1251,11 +1244,12 @@
     "kind": "Poster only",
     "date": "2027-01-04",
     "tz": "MT",
-    "status": "posted"
+    "status": "posted",
+    "time": "11:59 PM"
    }
   ],
   "note": "The short-talk deadline passed on 29 Sep 2026.",
-  "checked": "2026-11-21",
+  "checked": "2026-12-23",
   "once": true
  },
  {
@@ -1427,12 +1421,19 @@
    {
     "kind": "Abstract",
     "date": "2027-01-14",
+    "time": "1:00 PM",
+    "tz": "ET",
+    "status": "posted"
+   },
+   {
+    "kind": "Late-breaking",
+    "date": "2027-04-13",
     "tz": "ET",
     "status": "posted"
    }
   ],
-  "note": "Has nuclear receptor and steroid hormone tracks. Handling fee ($99 in 2026). In 2026 late-breaking ran 25 Mar to 21 Apr.",
-  "checked": "2026-11-21"
+  "note": "Has nuclear receptor and steroid hormone tracks. Handling fee $105. Late-breaking opens 23 Mar 2027.",
+  "checked": "2026-12-23"
  },
  {
   "id": "isct",
@@ -1690,27 +1691,21 @@
   "group": "Major oncology",
   "relevance": "other",
   "url": "https://www.asco.org/breakthrough",
-  "cycle": "2026",
+  "cycle": "2027",
   "city": "Singapore",
   "deadlines": [
    {
     "kind": "Abstract",
-    "date": "2026-02-24",
+    "date": "2027-02-23",
     "time": "11:59 PM",
     "tz": "ET",
     "status": "posted"
    }
   ],
-  "note": "Asia-Pacific meeting, mostly clinical. The 2026 call opened on 4 Dec 2025.",
-  "checked": "2026-11-22",
-  "meeting_start": "2026-06-25",
-  "meeting_end": "2026-06-27",
-  "next_cycle": {
-   "cycle": "2027",
-   "meeting_start": "2027-06-24",
-   "meeting_end": "2027-06-26",
-   "city": "Singapore"
-  }
+  "note": "Asia-Pacific meeting, mostly clinical.",
+  "checked": "2026-12-23",
+  "meeting_start": "2027-06-24",
+  "meeting_end": "2027-06-26"
  },
  {
   "id": "keystone-myeloid",
