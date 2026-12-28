@@ -790,7 +790,7 @@
     "kind": "Abstract",
     "date": "2027-01-26",
     "time": "11:59 PM",
-    "tz": "UTC",
+    "tz": "ET",
     "status": "posted"
    },
    {
@@ -802,8 +802,8 @@
     "note": "Placeholder required by 26 Jan"
    }
   ],
-  "note": "ASCO's two pages disagree: the abstract site says 11:59 PM UTC, the Dates to Know page says 11:59 PM ET. The earlier time (UTC) is shown here.",
-  "checked": "2026-11-21"
+  "note": "The abstract site now says 11:59 PM EST. It said 11:59 PM UTC when checked in November.",
+  "checked": "2026-12-28"
  },
  {
   "id": "aacr",
